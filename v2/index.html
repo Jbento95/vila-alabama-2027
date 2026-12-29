@@ -384,11 +384,24 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 .book img{width:92px;height:92px;object-fit:cover;object-position:center 50%;margin:auto;translate:4px 0;border-radius:50%;border:2px solid #debc78;background:white}
 .book b{display:block;font:22px Ink,cursive;color:#ffe2a5;padding:7px 0 0 8px}
 #memorias a{margin-top:12px}#memorias .help{font:15px/1.5 Arial,sans-serif;max-width:420px}
+
+.folhas{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:4;user-select:none}
+.folhas .petal{z-index:auto;pointer-events:none;animation-name:brisa;top:-24px}
+@keyframes brisa{
+ 0%{opacity:0;transform:translate3d(0,0,0) rotate(0deg)}
+ 14%,73%{opacity:var(--luz)}
+ 32%{transform:translate3d(var(--vento),34vh,0) rotate(170deg)}
+ 64%{transform:translate3d(0,69vh,0) rotate(340deg)}
+ 100%{opacity:0;transform:translate3d(var(--vento),calc(100vh + 52px),0) rotate(530deg)}
+}
+@media(max-width:760px){.folhas .petal:nth-child(n+11){display:none}.folhas .petal{width:8px;height:14px}}
+@media print,(prefers-reduced-motion:reduce){.folhas{display:none}}
 </style><body>
 <div id="intro" hidden><div id="stage"><small>Congregação Vila Alabama</small><h2>Uma mensagem especial<br><i>para você</i></h2>
 <button id="open" aria-label="Abrir convite"><div class="letter"></div><div class="flap"></div><div class="seal">VA</div></button>
 <button id="tap"><span>Toque para abrir</span></button><p>9 de janeiro de 2027</p><button id="skip">Pular abertura</button></div></div>
 <main>
+<div class="folhas" aria-hidden="true"><i class="petal" style="left:3%;--vento:3vw;--luz:0.65;animation-delay:-1.60s;animation-duration:10s;scale:0.55"></i><i class="petal" style="left:94%;--vento:-4vw;--luz:0.65;animation-delay:-5.46s;animation-duration:13s;scale:0.72"></i><i class="petal" style="left:12%;--vento:5vw;--luz:0.65;animation-delay:-9.32s;animation-duration:16s;scale:0.89"></i><i class="petal" style="left:86%;--vento:-6vw;--luz:0.65;animation-delay:-13.18s;animation-duration:12s;scale:1.06"></i><i class="petal" style="left:6%;--vento:7vw;--luz:0.65;animation-delay:-17.04s;animation-duration:15s;scale:0.55"></i><i class="petal" style="left:90%;--vento:-3vw;--luz:0.65;animation-delay:-20.90s;animation-duration:11s;scale:0.72"></i><i class="petal" style="left:22%;--vento:4vw;--luz:0.29;animation-delay:-24.76s;animation-duration:14s;scale:0.89"></i><i class="petal" style="left:72%;--vento:-5vw;--luz:0.29;animation-delay:-28.62s;animation-duration:10s;scale:1.06"></i><i class="petal" style="left:41%;--vento:6vw;--luz:0.29;animation-delay:-32.48s;animation-duration:13s;scale:0.55"></i><i class="petal" style="left:57%;--vento:-7vw;--luz:0.29;animation-delay:-36.34s;animation-duration:16s;scale:0.72"></i><i class="petal" style="left:17%;--vento:3vw;--luz:0.65;animation-delay:-40.20s;animation-duration:12s;scale:0.89"></i><i class="petal" style="left:81%;--vento:-4vw;--luz:0.65;animation-delay:-44.06s;animation-duration:15s;scale:1.06"></i><i class="petal" style="left:30%;--vento:5vw;--luz:0.29;animation-delay:-47.92s;animation-duration:11s;scale:0.55"></i><i class="petal" style="left:65%;--vento:-6vw;--luz:0.29;animation-delay:-51.78s;animation-duration:14s;scale:0.72"></i><i class="petal" style="left:50%;--vento:7vw;--luz:0.29;animation-delay:-55.64s;animation-duration:10s;scale:0.89"></i></div>
 <header class="green"><div><small>Congregação Vila Alabama</small><h1 tabindex="-1">Firmes hoje,<br><i>felizes para <br>sempre.</i></h1>
 <p>Reunião dos anciãos com pioneiros e missionários em campo para 2026-2027</p>
 <nav>Sábado · 9 de janeiro de 2027 · 15h</nav>
